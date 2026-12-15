@@ -1,0 +1,7 @@
+
+//acquisizione larghezza altezza lunghezza di una scatola per calcolarne il volume let larg = parseFloat(prompt("larghezza della scatola"));
+let al(prompt("altezza della scatola"));
+let lung = parseFloat(prompt("lunghezza della scatola"));
+//calcolo volume
+let vol=larg * alt* lung;
+console.log("volume scatola" + volume);
