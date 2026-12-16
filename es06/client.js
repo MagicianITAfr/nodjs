@@ -2,7 +2,7 @@ const net = require('net');
 const readline = require('readline');
 
 const HOST = process.argv[2] || 'localhost';
-const PORT = Number(process.argv[3]) || 6767;
+const PORT = Number(process.argv[3]) || 5940;
 
 const socket = net.connect(PORT, HOST);
 
