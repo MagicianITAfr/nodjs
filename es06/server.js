@@ -1,7 +1,7 @@
 const net = require('net');
 const readline = require('readline');
 
-const PORT = Number(process.env.PORT) || 6767; // Porta impostata a 6767
+const PORT = Number(process.env.PORT) || 5940; // Porta impostata a 5940
 const TIMEOUT_MS = Number(process.env.TIMEOUT_MS) || 5 * 60 * 1000;
 
 // Stato globale del server
