@@ -1,4 +1,4 @@
-  GNU nano 6.2                                                                                                                                       CalcolatriceServer.java                                                                                                                                                 import java.io.*;
+import java.io.*;
 import java.net.*;
 
 public class CalcolatriceServer
