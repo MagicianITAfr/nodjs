@@ -1,4 +1,4 @@
-  GNU nano 6.2                                                                                               CalcolatriceClient.java                                                                                                         import java.io.*;
+import java.io.*;
 import java.net.*;
 import java.util.*;
 
